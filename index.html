@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Job Application Form</title>
+</head>
+<body>
+
+  <h1 align="center">Job Application Form</h1>
+  <hr>
+
+  <form>
+
+    <h3>Personal Information</h3>
+
+    <label>Full Name:</label><br>
+    <input type="text" name="fullname" placeholder="Full Name" size="30" maxlength="30" required><br><br>
+
+    <label>Email Address:</label><br>
+    <input type="email" name="email" placeholder="Email Address" size="30" maxlength="30" required><br><br>
+
+    <label>Phone Number:</label><br>
+    <input type="tel" name="phone" placeholder="Phone Number" size="30" maxlength="30" required><br><br>
+
+    <label>Date of Birth:</label><br>
+    <input type="date" name="dob" required><br><br>
+
+    <label>Gender:</label><br>
+    <input type="radio" name="gender" value="male"> Male<br>
+    <input type="radio" name="gender" value="female"> Female<br>
+    <input type="radio" name="gender" value="other"> Other<br><br>
+
+    <h3>Job Details</h3>
+
+    <label>Position Applied For:</label><br>
+    <select name="position">
+      <option value="Manager">Manager</option>
+      <option value="Developer">Web Developer</option>
+      <option value="Designer">Graphic Designer</option>
+      <option value="Marketing">Marketing Executive</option>
+    </select><br><br>
+
+    <label>Expected Salary (PKR):</label><br>
+    <input type="number" name="salary"><br><br>
+
+    <label>Available Start Date:</label><br>
+    <input type="date" name="startdate"><br><br>
+
+    <h3>Education Background</h3>
+
+    <label>Highest Qualification:</label><br>
+    <select name="qualification">
+      <option value="matric">Matric</option>
+      <option value="intermediate">Intermediate</option>
+      <option value="bachelor">Bachelor's Degree</option>
+      <option value="master">Master's Degree</option>
+      <option value="other">Other</option>
+    </select><br><br>
+
+    <label>Field of Study:</label><br>
+    <input type="text" name="study" placeholder="Your Field of Study" size="30"><br><br>
+
+    <h3>Work Experience</h3>
+
+    <label>Do you have any prior experience?</label><br>
+    <input type="radio" name="experience" value="yes"> Yes<br>
+    <input type="radio" name="experience" value="no"> No<br><br>
+
+    <label>If yes, describe your experience:</label><br>
+    <textarea name="experience_details" rows="5" cols="40"></textarea><br><br>
+
+    <h3>Upload Resume</h3>
+    <input type="file" name="resume"><br><br>
+
+    <input type="checkbox" name="agree" required> I confirm that the information provided is true.<br><br>
+
+    <input type="submit" value="Submit Application">
+    <input type="reset" value="Clear Form">
+
+  </form>
+
+  <hr>
+  <p align="center">Thank you for applying! We will contact you soon if you are shortlisted.</p>
+
+</body>
+</html>
